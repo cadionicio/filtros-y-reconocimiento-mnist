@@ -1,0 +1,9 @@
+numpy==2.5.5
+scipy==1.18.1
+opencv-python==5.1.0.95
+matplotlib==3.11.2
+pandas==3.1.1
+scikit-learn==1.9.1
+openml==0.15.1
+preamble==0.0.4
+ipykernel==7.4.0
