@@ -1,0 +1,25 @@
+# Entorno virtual (cada persona crea el suyo)
+.venv/
+
+# Archivos temporales de Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Carpeta de trabajo que no es parte del proyecto
+Claude outputs/
+
+# Figuras que se generan al ejecutar el notebook
+responses/
+
+# PDF de la entrega del curso
+*.pdf
+
+# De la carpeta imagenes solo se suben las que usa el notebook
+imagenes/*
+!imagenes/cardinal1.jpg
+!imagenes/cardinal2.jpg
+!imagenes/leopard1.jpg
+!imagenes/leopard2.jpg
+!imagenes/panda1.jpg
+!imagenes/panda2.jpg
+!imagenes/gabor_filters.png
